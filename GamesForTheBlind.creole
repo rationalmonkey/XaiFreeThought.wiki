@@ -1,0 +1,12 @@
+Interesting games for the blind should be possible.  Some of the ideas to consider include:
+ * action games using spatial audio
+ ** games like frogger, pitfall, etc might be well suited
+ * the "display" could be "mood render" for non-blind players
+ * gyroscope / wii controller
+ * battleship, sub games, space ping, etc.
+ * Stand-alone game hardware could be made with multiple games included (like the intellivision all-in-ones) 
+ ** but with a headset jack and gyroscope instead of video out.
+ ** or could use Bluetooth audio for wireless headset support
+ ** physical positional switches for game selection
+ ** or voice command interface
+ 
