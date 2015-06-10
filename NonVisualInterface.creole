@@ -1,0 +1,6 @@
+The Star Trek computer interface and the Smalltalk IDE are both inspirations for a possible computer UI that could be interactive and voice controllable while allowing advanced programming to be performed.
+
+The system would need to be component based, with the ability to add, remove, monitor and interface with components that are loaded / registered.
+
+And outer "shell" would exist with a means to invoke it / return to it / bring it up - in a consistent manner from any context.  This shell is somewhat similar in function to a VM hypervisor - it need not do much other than be able to control the loading and unloading of modules, and their resource allocation (including access to input and output devices).
+
