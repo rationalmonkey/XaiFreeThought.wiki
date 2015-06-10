@@ -1,0 +1,26 @@
+Mapping input to effect is a very complex space and may be modeled in an infinite number of ways.
+
+However, historically and logically a few concepts seem either common or at the least readily understandable.
+
+ * sources of input
+ ** physical devices (a keyboard, touchscreen, mouse, gamepad, throttle
+ ** logical devices
+ ** virtual devices that mimic physical (or logical devices?)
+ ** multiple devices acting together (flight stick, throttle and rudder pedals)
+ * raw input from 1 or more devices
+ * mapping of raw input into an intermediate input format
+ ** ex: scan-codes to key-codes, terminal lines to parsed tokens, voice sounds to phenoms, phenoms to words, analog value normalization
+ * modifications / translation of input in either the raw form, intermediate form, or command form
+ ** ex: inverting the Y access, mouse acceleration, applying a controller scheme, keybindings, etc.
+ ** command macros
+ * translation of input (intermediate form) into game meaning / commands
+ * ex: walk forward, pivot camera by vector, shoot, switch weapon, save game, etc ...
+
+Any and all of the above may vary based on primary game state, or really any data within the game ... but ideally the reverse dependency (the input needing the game data to determine what to submit) should be managed explicitly and isolated where reasonable.
+
+In this way, even though technically the "full current game" affects the effect of the input in completely arbitrary ways ... it could be thought of that it affects the raw device and intermediate input only in extremely well defined and visible ways.  And only the generated "game commands" or "game input" in turn affect the game state in open-ended or ways.
+
+Which then also allows a tractability here, by virtue of all support game commands being able to be surfaced from the code, documentation or live system.  And even though the reality of the code is that an arbitrary number of translations are applied in a potentially large number of ways and places.  By partitioning the world into: 
+ * input to command translation
+ * command processing
+a lot of clarity and power is more readily available.  Such as storing command queues, test record and playback, emulating devices, simplified ai interface ...
