@@ -1,0 +1,15 @@
+Welcome to the XaiFreeThought wiki!
+
+Because this is my personal research and sandbox repository, not to be used for any one specific or large projects, the wiki will probably be a mishmash of largely unrelated things.  I wanted to cover 3 things on this home page however:
+ * I prefer Creole and Markdown wiki formats, but MediaWiki is also allowed.
+ * I plan to put 2 sections below, 1 for long term jumping off points to sub-areas, another for short-term jumping off points related to individuals and/or temporal todo type management.
+
+Top Level Areas
+
+Short Term or Personal Jump Links
+ * KeithTodo
+ * SpellCrafter
+ * ControllerMapping
+ * GamesForTheBlind
+ * NonVisualInterface
+ * ProgrammingLangauges
